@@ -1,0 +1,31 @@
+{
+ "releases": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-25",
+   "notes": [
+    "The first KeyZen: logins, cards, notes, identities and Wi-Fi in one vault, locked with a master password that only you know.",
+    "Open the vault with a fingerprint, PIN or pattern on Android, and print a recovery key in case you forget the password.",
+    "Your devices stay in sync through your own Google Drive, where everything is encrypted. Pull down on the vault to sync at once.",
+    "On Android, KeyZen fills in and saves passwords in other apps.",
+    "One-time codes, a password generator, a check for weak and reused passwords, earlier passwords, and a trash.",
+    "Import from Samsung Pass, Chrome and Bitwarden.",
+    "Choose your own colours. The layout fits phones, tablets and computers."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.1.0/KeyZen.apk",
+     "sha256": "aed65616dda7090d1c025380e4929c5de68f38ba556f8fc4c9ae7fd1ed01caf8"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.1.0/KeyZen-linux.deb",
+     "sha256": "b1cb476e60aee5f499c87dfa0babd1c81e546546ef359da2ea4986fb3ca6fa83"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.1.0/KeyZen-linux.AppImage",
+     "sha256": "a5129d46d14538686d9806280d14b4cd13e0f2c10713d84589572da695b204df"
+    }
+   }
+  }
+ ]
+}
