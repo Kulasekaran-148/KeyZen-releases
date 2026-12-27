@@ -1,6 +1,30 @@
 {
  "releases": [
   {
+   "version": "0.2.0",
+   "date": "2026-12-27",
+   "notes": [
+    "Add a card by scanning it with the camera, in the Android app. It is read on the phone, and no picture is kept or sent.",
+    "Crop, zoom, turn and mirror your profile picture, and change its light and colour.",
+    "The version now shows beside the app's name.",
+    "An app left open also notices new versions."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.2.0/KeyZen.apk",
+     "sha256": "538646d70ce81f8b3e8c5e122cf7b1c10c3ce4f532eee41d1a950c62a89c0226"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.2.0/KeyZen-linux.deb",
+     "sha256": "42cc91b91663101912f83703b5b84f841e55c0c4f3d156e6518966aadc6fa771"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.2.0/KeyZen-linux.AppImage",
+     "sha256": "0b7922a2ee5241d0aa1ee2e0513b50e351c943e40c8603186131287bcdcc9b2d"
+    }
+   }
+  },
+  {
    "version": "0.1.0",
    "date": "2026-12-25",
    "notes": [
