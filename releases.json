@@ -1,6 +1,33 @@
 {
  "releases": [
   {
+   "version": "0.3.0",
+   "date": "2026-12-28",
+   "notes": [
+    "Keep photos with an item, such as a scan of a passport. They are encrypted, sync with the rest and are part of your backups.",
+    "KeyZen reminds you before a card or an identity document expires.",
+    "The logo and the app's icon follow the colours you choose.",
+    "Favourites have a star in your accent colour, also in front of their name in the lists.",
+    "The card on the home screen shines.",
+    "Scanning a card on Android no longer closes the app.",
+    "A card's expiry always shows with a slash, such as 08/29, also on cards saved without one."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.3.0/KeyZen.apk",
+     "sha256": "34e8f5c557ad91aec8d82dc7243e4c7bbc8d9292b979aa01ffd80dbdbeb56eaa"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.3.0/KeyZen-linux.deb",
+     "sha256": "a4f2593809e1307166322772320134524547076474e1ad4100cea9695e21be78"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.3.0/KeyZen-linux.AppImage",
+     "sha256": "00a1b5abb6aa4dd309ea12ba04277644f69487302bc19e349fcedac31b0e372b"
+    }
+   }
+  },
+  {
    "version": "0.2.0",
    "date": "2026-12-27",
    "notes": [
