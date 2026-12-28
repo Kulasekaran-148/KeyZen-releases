@@ -1,6 +1,28 @@
 {
  "releases": [
   {
+   "version": "0.3.2",
+   "date": "2026-12-28",
+   "notes": [
+    "KeyZen looks for a new version every time you open it.",
+    "Settings shows which Google account your vault syncs with."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.3.2/KeyZen.apk",
+     "sha256": "63c298b97f569dca9c44baa7c5a008dfc3a13ed9720c300cd417a2489b666d4b"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.3.2/KeyZen-linux.deb",
+     "sha256": "2bff11fa9ba0e5f91936a4ef05a498431b33d6bab7ec4297f0bfa801682638f7"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.3.2/KeyZen-linux.AppImage",
+     "sha256": "c5c6682c23692a1652882a055a91dc4134147985576fca032ecac86350744bbf"
+    }
+   }
+  },
+  {
    "version": "0.3.1",
    "date": "2026-12-28",
    "notes": [
