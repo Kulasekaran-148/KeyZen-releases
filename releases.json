@@ -1,6 +1,28 @@
 {
  "releases": [
   {
+   "version": "0.3.1",
+   "date": "2026-12-28",
+   "notes": [
+    "Scanning a card is much better: it reads names and dates more reliably, also on cards held upright, and you can hold the card further away.",
+    "KeyZen tells you when a card was hard to read, so you can check every digit."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.3.1/KeyZen.apk",
+     "sha256": "2619a3793a9ca23d5f88e603324106e9d6d12b12ce50b5700b627d33edf52e20"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.3.1/KeyZen-linux.deb",
+     "sha256": "d094eaa12298ebc707662305f9f32b277f7e9c44071170da708a1c8c9d780d6e"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.3.1/KeyZen-linux.AppImage",
+     "sha256": "f2534923b420eb0f642e2df66d9768b8fe6b37399a6faab30b758995e0a481b7"
+    }
+   }
+  },
+  {
    "version": "0.3.0",
    "date": "2026-12-28",
    "notes": [
