@@ -1,6 +1,31 @@
 {
  "releases": [
   {
+   "version": "0.4.0",
+   "date": "2026-12-29",
+   "notes": [
+    "A short tour shows you around after you create a vault. You can skip it, or take it again in Settings, under About.",
+    "A tip a day in your vault, picked at random. You can turn tips off in Settings, under About.",
+    "A login you chose on one page in a browser or app is no longer offered on that app's other pages. You may need to choose it once more on the pages where you use it.",
+    "Each website, and each screen of an app, offers the login you last used there first.",
+    "You can move your profile picture in its circle again later. Choose your picture once more to be able to."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.4.0/KeyZen.apk",
+     "sha256": "50a1f29e97b4ce392cd1ec355a6678ff8f1180af3f229d8b7abc40ba98354a66"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.4.0/KeyZen-linux.deb",
+     "sha256": "df52ff6cc8a4a88bbc2953a99a3d7c633dc16bb629d05f7783194f02fb678a9f"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.4.0/KeyZen-linux.AppImage",
+     "sha256": "96f3540bbff5221c511494d7be374a65d494cbe1652b8521c970071ccf7d3a3f"
+    }
+   }
+  },
+  {
    "version": "0.3.2",
    "date": "2026-12-28",
    "notes": [
