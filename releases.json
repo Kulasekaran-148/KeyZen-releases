@@ -1,6 +1,28 @@
 {
  "releases": [
   {
+   "version": "0.4.1",
+   "date": "2027-01-01",
+   "notes": [
+    "A password you save for a Wi-Fi network is no longer offered on other screens of your phone, such as Samsung's Secure Folder. You may need to choose your login once more on the phone's own screens, with Search KeyZen.",
+    "Saving the password of another Wi-Fi network no longer replaces one you saved before."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.4.1/KeyZen.apk",
+     "sha256": "199787d8f2691499b8fedefc63d2e3ba58f7a4e1166dd605aa15231bd0b1b2ef"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.4.1/KeyZen-linux.deb",
+     "sha256": "d37a59e61a8c2f4958f3eb61c72b714a52ee5b54cb59f3c1b8a97d694818fab6"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.4.1/KeyZen-linux.AppImage",
+     "sha256": "517105b48b0aaeb3c215b97c4cb734b8306d830cc603c6bcf02ec365e613fdc3"
+    }
+   }
+  },
+  {
    "version": "0.4.0",
    "date": "2026-12-29",
    "notes": [

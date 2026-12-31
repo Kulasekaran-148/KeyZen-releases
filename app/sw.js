@@ -3,8 +3,8 @@
 // - Pages: from the network when online (a reload picks up a new version), else from the cache.
 // - Other files: from the cache; their names change with every build.
 // Only the app's own files are touched: Google sign-in and Drive requests pass straight through.
-const VERSION = '6724550a74f4a7b6'
-const FILES = ["apple-touch-icon.png","assets/extension-A9LIIeXm.js","assets/figtree-latin-ext-wght-normal-DCwSJGxG.woff2","assets/figtree-latin-wght-normal-D_ZTVpCC.woff2","assets/index-CHUiTAtU.css","assets/index-IB2JhGHg.js","assets/kdf.worker-YAlgVan4.js","assets/montserrat-cyrillic-ext-wght-normal-CO5hGrJv.woff2","assets/montserrat-cyrillic-wght-normal-EAA9jha_.woff2","assets/montserrat-latin-ext-wght-normal-BsZE-iaG.woff2","assets/montserrat-latin-wght-normal-l_AIctKy.woff2","assets/montserrat-vietnamese-wght-normal-k7S-YeeD.woff2","assets/selftest-afp0JTEJ.js","assets/web-Cz9EW3kH.js","favicon.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest"]
+const VERSION = 'c709e23472b273c6'
+const FILES = ["apple-touch-icon.png","assets/extension-C-jq2c3F.js","assets/figtree-latin-ext-wght-normal-DCwSJGxG.woff2","assets/figtree-latin-wght-normal-D_ZTVpCC.woff2","assets/index-BvUXGRJu.js","assets/index-CHUiTAtU.css","assets/kdf.worker-YAlgVan4.js","assets/montserrat-cyrillic-ext-wght-normal-CO5hGrJv.woff2","assets/montserrat-cyrillic-wght-normal-EAA9jha_.woff2","assets/montserrat-latin-ext-wght-normal-BsZE-iaG.woff2","assets/montserrat-latin-wght-normal-l_AIctKy.woff2","assets/montserrat-vietnamese-wght-normal-k7S-YeeD.woff2","assets/selftest-CABptjz0.js","assets/web-Dx77XHTM.js","favicon.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest"]
 const CACHE = `keyzen-${VERSION}`
 
 self.addEventListener('install', (event) => {
