@@ -1,6 +1,29 @@
 {
  "releases": [
   {
+   "version": "0.4.2",
+   "date": "2027-01-01",
+   "notes": [
+    "When KeyZen offers to save a new login, you can name it and fill in the rest first: website, one-time code, notes and your own fields.",
+    "A password from your phone's own settings can be saved as Wi-Fi. A new password for a Wi-Fi you already saved updates it.",
+    "Fixed: a login was sometimes not saved when an app closed its sign-in page right away."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.4.2/KeyZen.apk",
+     "sha256": "75df55701a7b3743ff63ec5f24481cb421e2f2c503faea92c7f790cec0181a1f"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.4.2/KeyZen-linux.deb",
+     "sha256": "671b860ea29f32ee4ac0a9d7d67b63edd7fa72a0fc4d5de91b6dce5338ca03fa"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/KeyZen-releases/releases/download/v0.4.2/KeyZen-linux.AppImage",
+     "sha256": "05b505e0ee44575de9b7738c07b25a4b76e8e97f0ec2b0e44aa79f735b160357"
+    }
+   }
+  },
+  {
    "version": "0.4.1",
    "date": "2027-01-01",
    "notes": [
